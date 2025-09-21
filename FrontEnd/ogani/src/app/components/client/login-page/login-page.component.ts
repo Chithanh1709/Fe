@@ -47,7 +47,12 @@ export class LoginPageComponent implements OnInit {
         this.isLoginFailed = false;
         this.roles = this.storageService.getUser().roles;
         this.showSuccess("Đăng nhập thành công!!");
-        this.router.navigate(['/']);
+        if(this.roles.includes('ROLE_ADMIN')){
+          this.router.navigate(['/admin']);
+        }else{
+          this.router.navigate(['/']);
+          this.showError("Bạn không có quyền truy cập trang admin!!");
+        }
       },error: err =>{
         console.log(err);
         this.isLoggedIn = false;

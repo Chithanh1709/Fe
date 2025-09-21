@@ -1,0 +1,80 @@
+/* Tùy chỉnh card */
+.p-card {
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Tùy chỉnh toolbar */
+.p-toolbar {
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #dee2e6;
+  padding: 1rem;
+}
+
+/* Tùy chỉnh bảng */
+.p-table {
+  margin-top: 1rem;
+}
+
+.p-table img {
+  max-width: 100px;
+  height: auto;
+  border-radius: 4px;
+}
+
+/* Tùy chỉnh dialog */
+.p-dialog {
+  max-width: 90vw; /* Responsive hơn so với 30vw cố định */
+}
+
+/* Tùy chỉnh input và textarea */
+.p-fluid .field {
+  margin-bottom: 1.5rem;
+}
+
+.p-fluid input,
+.p-fluid textarea {
+  width: 100%;
+  border-radius: 4px;
+}
+
+/* Tùy chỉnh ảnh trong dialog chọn ảnh */
+.list-image img {
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.list-image img:hover {
+  transform: scale(1.05);
+}
+
+/* Tùy chỉnh nút */
+.p-button-success {
+  background-color: #28a745;
+  border-color: #28a745;
+}
+
+.p-button-warning {
+  background-color: #ffc107;
+  border-color: #ffc107;
+}
+
+.p-button-danger {
+  background-color: #dc3545;
+  border-color: #dc3545;
+}
+
+/* Responsive cho màn hình nhỏ */
+@media (max-width: 768px) {
+  .p-table {
+    min-width: 100% !important; /* Ghi đè min-width: 75rem */
+  }
+
+  .p-dialog {
+    width: 95vw;
+  }
+
+  .p-table img {
+    max-width: 80px;
+  }
+}
